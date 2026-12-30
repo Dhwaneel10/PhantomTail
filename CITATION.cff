@@ -1,0 +1,13 @@
+﻿cff-version: 1.2.0
+message: "If you use these scripts, Simulink models, or load tables, please cite this archive."
+type: software
+title: "Phantom Tail: Coupled Aero-Servo-Structural VLM, Simulink, and Load Dataset"
+authors:
+  - family-names: "Pandya"
+    given-names: "Dhwaneel Sahil"
+    orcid: "https://orcid.org/0009-0007-9900-5774"
+    affiliation: "Amrita Vishwa Vidyapeetham"
+version: "1.0.0"
+date-released: "2026-12-30"
+license: MIT
+repository-code: "https://github.com/Dhwaneel10/PhantomTail"
